@@ -1,0 +1,18 @@
+[project]
+name = "kernel-dev"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "jax[cuda12]>=0.6.2",
+    "pytest>=9.0.2",
+    "torch>=2.9.1",
+    "triton>=3.5.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["rwkv7*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
